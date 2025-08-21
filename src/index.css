@@ -1,0 +1,55 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Base styles for dark mode */
+.dark body {
+  background-color: #1a202c; /* Example dark background */
+  color: #e2e8f0; /* Example light text */
+}
+
+/* Base styles for light mode */
+.light body {
+  background-color: #ffffff; /* Example light background */
+  color: #2d3748; /* Example dark text */
+}
+
+/* Ensure smooth transition for background/text color when toggling theme */
+.dark, .light {
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+/* Custom scrollbar styling (already from previous steps) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #333; /* Darker track for dark mode */
+}
+::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #777;
+}
+
+/* For light mode scrollbar (if needed) */
+/*
+.light ::-webkit-scrollbar-track {
+  background: #f0f0f0;
+}
+.light ::-webkit-scrollbar-thumb {
+  background: #ccc;
+}
+*/
